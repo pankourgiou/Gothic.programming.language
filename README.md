@@ -1,0 +1,1 @@
+This is the html version of Gothic programming language it's a simple language the repl is changing colours and there are some basic commands. You will have to copy-paste the code save it as .html and then double click the file and you will see a full working programming language with examples!!I hope you enjoy!
